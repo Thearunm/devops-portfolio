@@ -1,0 +1,25 @@
+#!/bin/bash
+echo "======= File Manger ======"
+mkdir -p backup
+if [ -f test1.txt ]
+then
+cp test1.txt backup
+echo "backup completed"
+else
+echo "error backup failed"
+fi
+
+if [ -f test2.txt ]
+then
+cp test2.txt backup
+echo "backup completed"
+else
+echo "error backup failed"
+fi
+echo "task completed"
+ls -l backup/
+
+
+
+
+
