@@ -1,0 +1,20 @@
+#!/bin/bash
+
+# Script: Organize files into folders
+
+echo "=== File Organizer Script ==="
+echo "Creating folders..."
+
+mkdir -p documents
+mkdir -p images
+mkdir -p archives
+
+echo "Moving files..."
+mv *.txt documents/ 2>/dev/null
+mv *.jpg images/ 2>/dev/null
+mv *.zip archives/ 2>/dev/null
+
+echo "Organization complete!"
+ls -la
+
+exit 0
