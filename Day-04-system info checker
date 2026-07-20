@@ -1,0 +1,23 @@
+#!/bin/bash
+
+# Script: Check system information
+
+echo "=== System Information ==="
+
+echo "Hostname: $(hostname)"
+echo "Current user: $(whoami)"
+echo "Today's date: $(date)"
+
+echo ""
+echo "Disk usage:"
+df -h
+
+echo ""
+echo "Memory usage:"
+free -h
+
+echo ""
+echo "Running processes:"
+ps aux | head -5
+
+exit 0
