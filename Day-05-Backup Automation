@@ -1,0 +1,25 @@
+#!/bin/bash
+
+# Script: Automated backup
+
+BACKUP_DIR="backups_$(date +%Y%m%d_%H%M%S)"
+
+echo "=== Starting Backup ==="
+echo "Backup folder: $BACKUP_DIR"
+
+mkdir -p "$BACKUP_DIR"
+
+echo "Copying files..."
+cp *.sh "$BACKUP_DIR/" 2>/dev/null
+cp *.txt "$BACKUP_DIR/" 2>/dev/null
+
+echo "Compressing backup..."
+tar -czf "${BACKUP_DIR}.tar.gz" "$BACKUP_DIR"
+
+echo "Removing temporary folder..."
+rm -rf "$BACKUP_DIR"
+
+echo "Backup complete!"
+ls -lh *.tar.gz
+
+exit 0
